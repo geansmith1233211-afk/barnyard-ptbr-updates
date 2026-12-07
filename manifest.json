@@ -1,46 +1,46 @@
 {
-  "version": "15.8",
-  "base_apk": "staging_v15.8.apk",
+  "version": "15.9",
+  "base_apk": "staging_v15.9.apk",
   "files": [
     {
       "path": "Data/Locale/eng-uk.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Locale/eng.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Locale/fre.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Locale/ger.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Locale/ita.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Locale/jpn.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Locale/nld.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Locale/spa.trb",
-      "size": 275640,
-      "sha256": "70792095ac5a9cdd7205847e0a1c20d63b5073e8297fbd89b5f78aacdc7ae980"
+      "size": 275880,
+      "sha256": "dc7ef94e791c8a8b783214ec33141a3acd2a7c659f38bfcef1ba925bbdc138f4"
     },
     {
       "path": "Data/Subs/DEU/lib_misc.trb",
@@ -163,9 +163,9 @@
       "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
     }
   ],
-  "tar_sha256": "da64b15717a15e1a05eb6a541bd97be1a5adc768b27f38f81c278a052fbba80a",
-  "tar_size": 3150144,
-  "idx_sha256": "f74a7e613ee2556bb1c48c35237dd0759de673aa3da7900cdca21f33ee004b06",
+  "tar_sha256": "2e9bda24bf80e9e52ff5daf25bbf8a762a4215cdaabd9ac7d569955c3389a2a0",
+  "tar_size": 3152064,
+  "idx_sha256": "64c443101664f1310e8034dbf642ed9e90235de88bd678ace5a2697eb2dc18a9",
   "idx_size": 244659,
   "index_lines": 5513
 }
