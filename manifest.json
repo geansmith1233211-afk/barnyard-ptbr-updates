@@ -1,0 +1,171 @@
+{
+  "version": "15.1",
+  "base_apk": "Barnyard_PT-BR_v14.apk",
+  "files": [
+    {
+      "path": "Data/Locale/eng-uk.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Locale/eng.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Locale/fre.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Locale/ger.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Locale/ita.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Locale/jpn.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Locale/nld.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Locale/spa.trb",
+      "size": 275608,
+      "sha256": "2d474d90882e35b8797b9d418104457e40ab044b2a362505fe26d005257e7482"
+    },
+    {
+      "path": "Data/Subs/DEU/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/DEU/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/DEU/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    },
+    {
+      "path": "Data/Subs/ENG/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/ENG/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/ENG/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    },
+    {
+      "path": "Data/Subs/ESL/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/ESL/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/ESL/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    },
+    {
+      "path": "Data/Subs/FRE/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/FRE/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/FRE/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    },
+    {
+      "path": "Data/Subs/GBR/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/GBR/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/GBR/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    },
+    {
+      "path": "Data/Subs/ITA/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/ITA/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/ITA/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    },
+    {
+      "path": "Data/Subs/JPN/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/JPN/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/JPN/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    },
+    {
+      "path": "Data/Subs/NLD/lib_misc.trb",
+      "size": 108740,
+      "sha256": "4c429a351fc39000e56ecca7fcf6751f3533d8936b1373f6f8541695433f5d81"
+    },
+    {
+      "path": "Data/Subs/NLD/lib_sim.trb",
+      "size": 764,
+      "sha256": "c59b41b60ac498d60ccd4a4a803545e7311d324d2d09f413cde8c915c54c3b6d"
+    },
+    {
+      "path": "Data/Subs/NLD/lib_sseqs.trb",
+      "size": 8624,
+      "sha256": "79ad9040d0d719c1097765568c5f84c028423cc7b095f942ac37cca75ea94a9c"
+    }
+  ],
+  "tar_sha256": "19777515c58e3396c1e4e1668786948676ff2be42175a3b690cfafbcb37f206c",
+  "tar_size": 3149888,
+  "idx_sha256": "c0f6913db2774cc6a824b3afa739c42cf55d3d66118dad43aaf8d1bbe280b63d",
+  "idx_size": 244659,
+  "index_lines": 5513
+}
