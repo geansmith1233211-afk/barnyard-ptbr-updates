@@ -1,0 +1,75 @@
+{
+  "version": "neve-v1-lite",
+  "idx_path": "neve-lite.idx",
+  "tar_size": 37087240,
+  "tar_sha256": "fe7a1b7181f18b996ddf4cf489d49c03321e6179af35e2530e349e310f3ac057",
+  "idx_size": 44306,
+  "idx_sha256": "26418a11fe642affce6a936aefece03a4ad2ee163986d9d8db4d1df5c5e79a1d",
+  "block_size": 8388608,
+  "chunks": [
+    {
+      "i": 0,
+      "path": "neve/v1-lite/chunk-00.bin",
+      "size": 8388608,
+      "sha256": "f5f32f30b7f1e89e120ed8790b33280ae099abc36da4e42a1cf189f5a1507843"
+    },
+    {
+      "i": 1,
+      "path": "neve/v1-lite/chunk-01.bin",
+      "size": 8388608,
+      "sha256": "73de0f5f0544a593e2ee6ef7bf133572f2b6d30218266df154a550cf2cdf80bc"
+    },
+    {
+      "i": 2,
+      "path": "neve/v1-lite/chunk-02.bin",
+      "size": 8388608,
+      "sha256": "d6b66ff98b05761a6f5af658a9ae0d9d67cca99ec6d92fa0d6d93eef94f5c34e"
+    },
+    {
+      "i": 3,
+      "path": "neve/v1-lite/chunk-03.bin",
+      "size": 8388608,
+      "sha256": "3562e950fd6c815bf886a6f488240335ee3ccc905850378bffb3fcd80c6679a0"
+    },
+    {
+      "i": 4,
+      "path": "neve/v1-lite/chunk-04.bin",
+      "size": 3532808,
+      "sha256": "ba587fe19551a6832e66b20d386b623ae2a315b6dd9928d473080ccd8afc6b91"
+    }
+  ],
+  "blocks": [
+    {
+      "i": 0,
+      "offset": 0,
+      "size": 8388608,
+      "sha256": "f5f32f30b7f1e89e120ed8790b33280ae099abc36da4e42a1cf189f5a1507843"
+    },
+    {
+      "i": 1,
+      "offset": 8388608,
+      "size": 8388608,
+      "sha256": "73de0f5f0544a593e2ee6ef7bf133572f2b6d30218266df154a550cf2cdf80bc"
+    },
+    {
+      "i": 2,
+      "offset": 16777216,
+      "size": 8388608,
+      "sha256": "d6b66ff98b05761a6f5af658a9ae0d9d67cca99ec6d92fa0d6d93eef94f5c34e"
+    },
+    {
+      "i": 3,
+      "offset": 25165824,
+      "size": 8388608,
+      "sha256": "3562e950fd6c815bf886a6f488240335ee3ccc905850378bffb3fcd80c6679a0"
+    },
+    {
+      "i": 4,
+      "offset": 33554432,
+      "size": 3532808,
+      "sha256": "ba587fe19551a6832e66b20d386b623ae2a315b6dd9928d473080ccd8afc6b91"
+    }
+  ],
+  "baseDataVersion": "data-v4",
+  "baseTextVersion": "15.23"
+}
