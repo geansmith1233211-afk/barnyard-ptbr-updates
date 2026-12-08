@@ -1,83 +1,83 @@
 {
-  "version": "neve-v1",
+  "version": "neve-v2",
   "idx_path": "neve.idx",
-  "tar_size": 96827812,
-  "tar_sha256": "f6417679432e9fb5af1f252e309263ccfc5af02c8a726eba44bd7afbafc111c6",
-  "idx_size": 44427,
-  "idx_sha256": "cb02b6de0ba8f5f2e99625fd0837e0634899f5aa8ca9d6e859be6233520f50c8",
+  "tar_size": 92623856,
+  "tar_sha256": "68ecc8e3edd4d2199b6447c1a1ce706d10fd830d93bf2e3d326845ef2850e5d8",
+  "idx_size": 44139,
+  "idx_sha256": "e93d9b0342088aefab178a3a4d1d151bd56dba88cab16848f7ac409f77d5991f",
   "block_size": 8388608,
   "chunks": [
     {
       "i": 0,
-      "path": "neve/v1/chunk-00.bin",
+      "path": "neve/v2/chunk-00.bin",
       "size": 8388608,
       "sha256": "d1e0447c53ce42b4cd35fc6ef3733de6786713e238e22c8b1ebe9d65dc5be169"
     },
     {
       "i": 1,
-      "path": "neve/v1/chunk-01.bin",
+      "path": "neve/v2/chunk-01.bin",
       "size": 8388608,
       "sha256": "cd99425626c7af0070178102fcf096662f3f2966485dd6e0f442cc5d4d92ac5c"
     },
     {
       "i": 2,
-      "path": "neve/v1/chunk-02.bin",
+      "path": "neve/v2/chunk-02.bin",
       "size": 8388608,
       "sha256": "e890ab484a981fc8bfb912579971deef0a46f4cd4f397a7e43a0590e2e1c1348"
     },
     {
       "i": 3,
-      "path": "neve/v1/chunk-03.bin",
+      "path": "neve/v2/chunk-03.bin",
       "size": 8388608,
       "sha256": "60f0e3cfad970551377ea5350ef5a3d53d0a8e543728ffaf9567938b5cb1618a"
     },
     {
       "i": 4,
-      "path": "neve/v1/chunk-04.bin",
+      "path": "neve/v2/chunk-04.bin",
       "size": 8388608,
       "sha256": "4609546adf2782a30798417f2fe0ca81af0ea704a4d349c418b49b289ecb4db0"
     },
     {
       "i": 5,
-      "path": "neve/v1/chunk-05.bin",
+      "path": "neve/v2/chunk-05.bin",
       "size": 8388608,
       "sha256": "d323fcd2025fec762d2b547581af291d25a5813ed2f917f61babdf78c96473bf"
     },
     {
       "i": 6,
-      "path": "neve/v1/chunk-06.bin",
+      "path": "neve/v2/chunk-06.bin",
       "size": 8388608,
       "sha256": "1e67d60f9a97ecdab3f10e47da258cf12be4e57e52d16679cba053c2c37bf08c"
     },
     {
       "i": 7,
-      "path": "neve/v1/chunk-07.bin",
+      "path": "neve/v2/chunk-07.bin",
       "size": 8388608,
-      "sha256": "939e5c4702c1a0b88e737788f46c392cd2feb097ff86a311e40c39c1b36dcb64"
+      "sha256": "d99f6103301836967b11a3fe115c716d0b0449c1ed7bb9051971649a6dc80934"
     },
     {
       "i": 8,
-      "path": "neve/v1/chunk-08.bin",
+      "path": "neve/v2/chunk-08.bin",
       "size": 8388608,
-      "sha256": "d9434532832bc873d532a39dd433c8b28a52884028daeb08c71489b26e9ce773"
+      "sha256": "bcb09b7c21c59d29402831b8cdb650cc9a4bb0be8f7218ef62d2ade1b6a25a83"
     },
     {
       "i": 9,
-      "path": "neve/v1/chunk-09.bin",
+      "path": "neve/v2/chunk-09.bin",
       "size": 8388608,
-      "sha256": "e8bac6abe943b8b286a2a9c568665d953c4d9b9f7eca7eb5339dbb0fe018c40e"
+      "sha256": "b864ec3f5a932f75c1cfbf3ff3e06b57b401dffaa6767d1026018567c6f5cc39"
     },
     {
       "i": 10,
-      "path": "neve/v1/chunk-10.bin",
+      "path": "neve/v2/chunk-10.bin",
       "size": 8388608,
-      "sha256": "185dbf9a678487ca51fc418c86645365df4f4c997b324897b8aff09644ad8738"
+      "sha256": "509e36b1a7515bdc4911bcc40d0088fe953ea0cf115123190d3a6dd9cbde07d4"
     },
     {
       "i": 11,
-      "path": "neve/v1/chunk-11.bin",
-      "size": 4553124,
-      "sha256": "041496babc6dfcfbabff1e138af0acc33da0920eaf91120055c98353df8b9ac8"
+      "path": "neve/v2/chunk-11.bin",
+      "size": 349168,
+      "sha256": "7ff2c3690b5fd2277d2d4254416510156ee8a4de702a23992ca4f3ca9b256d24"
     }
   ],
   "blocks": [
@@ -127,31 +127,31 @@
       "i": 7,
       "offset": 58720256,
       "size": 8388608,
-      "sha256": "939e5c4702c1a0b88e737788f46c392cd2feb097ff86a311e40c39c1b36dcb64"
+      "sha256": "d99f6103301836967b11a3fe115c716d0b0449c1ed7bb9051971649a6dc80934"
     },
     {
       "i": 8,
       "offset": 67108864,
       "size": 8388608,
-      "sha256": "d9434532832bc873d532a39dd433c8b28a52884028daeb08c71489b26e9ce773"
+      "sha256": "bcb09b7c21c59d29402831b8cdb650cc9a4bb0be8f7218ef62d2ade1b6a25a83"
     },
     {
       "i": 9,
       "offset": 75497472,
       "size": 8388608,
-      "sha256": "e8bac6abe943b8b286a2a9c568665d953c4d9b9f7eca7eb5339dbb0fe018c40e"
+      "sha256": "b864ec3f5a932f75c1cfbf3ff3e06b57b401dffaa6767d1026018567c6f5cc39"
     },
     {
       "i": 10,
       "offset": 83886080,
       "size": 8388608,
-      "sha256": "185dbf9a678487ca51fc418c86645365df4f4c997b324897b8aff09644ad8738"
+      "sha256": "509e36b1a7515bdc4911bcc40d0088fe953ea0cf115123190d3a6dd9cbde07d4"
     },
     {
       "i": 11,
       "offset": 92274688,
-      "size": 4553124,
-      "sha256": "041496babc6dfcfbabff1e138af0acc33da0920eaf91120055c98353df8b9ac8"
+      "size": 349168,
+      "sha256": "7ff2c3690b5fd2277d2d4254416510156ee8a4de702a23992ca4f3ca9b256d24"
     }
   ],
   "baseDataVersion": "data-v4",
