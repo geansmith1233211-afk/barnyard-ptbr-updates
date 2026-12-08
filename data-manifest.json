@@ -1,8 +1,8 @@
 {
-  "version": "data-v3",
+  "version": "data-v4",
   "tar_url": "https://github.com/geansmith1233211-afk/barnyard-ptbr-updates/releases/download/data-v1/Barnyard-Data-v1.tar",
   "tar_size": 1751586940,
-  "tar_sha256": "8f12d0fff0c4b3fee852a9fc498d942f64a7acc2e62be5565aa40a65fc291694",
+  "tar_sha256": "20a789200d0a360392d2545a3339bac215d27d268ff1fff5711e4b06e944216c",
   "idx_size": 284471,
   "idx_sha256": "5d07208a7783bf766d479e0ae8f98df01600cff21bd9aa6c719d5ece801db63d",
   "block_size": 33554432,
@@ -77,7 +77,7 @@
       "i": 11,
       "offset": 369098752,
       "size": 33554432,
-      "sha256": "a123619dac3ce12ada4d96845a8842c812c400a02587c76f10c28217641bab57"
+      "sha256": "1ee3acc38f5e8c180acbc7f8baa5eec1eb32b09dcb46b91fde3e2e024419f35c"
     },
     {
       "i": 12,
@@ -161,7 +161,7 @@
       "i": 25,
       "offset": 838860800,
       "size": 33554432,
-      "sha256": "7a87563b267f7b884ec8a671d1febface1dda9d4527ef833056271db17b41df1"
+      "sha256": "cfd5c7d0f6fb0ff02bc501ebfcfe431a14132a8ff81b919274528ba45f39f2a6"
     },
     {
       "i": 26,
@@ -361,7 +361,7 @@
       "i": 5,
       "path": "gamedata/v1/chunk-05.bin",
       "size": 67108864,
-      "sha256": "66669ac9d95719635c21e681fe84344299037e3f961d411886927915d98ed503"
+      "sha256": "b1e3807489c81bbbe89a1a6aa43e2b58819aa4f5491a0331f50e291e6543e1e7"
     },
     {
       "i": 6,
@@ -403,7 +403,7 @@
       "i": 12,
       "path": "gamedata/v1/chunk-12.bin",
       "size": 67108864,
-      "sha256": "26566b12ff804a81d453bd4e5147ce4797a57edea764b99882b30ded8ed51d52"
+      "sha256": "1ebdc89544d8ab2bdf06368e67ae75d75b8c7c2e6d6cd85ad3f206a341497d24"
     },
     {
       "i": 13,
