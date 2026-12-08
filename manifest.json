@@ -1,56 +1,56 @@
 {
-  "version": "15.22",
-  "base_apk": "Barnyard_PT-BR_v26.apk",
+  "version": "15.23",
+  "base_apk": "Barnyard_PT-BR_v29.apk",
   "files": [
     {
       "path": "Data/GUI/texsec.trb",
       "size": 110508,
-      "sha256": "4ffc531d121e272f0483fe8d88eafa4a34a140973e1669af6299ea6025ceff9b"
+      "sha256": "4c88fe3bdf88f5a6cac1695acca9acaef70fd114add330e61aa117f39ee3d222"
     },
     {
       "path": "Data/Locale/eng-uk.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Locale/eng.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Locale/fre.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Locale/ger.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Locale/ita.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Locale/jpn.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Locale/nld.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Locale/spa.trb",
       "size": 267832,
-      "sha256": "ca41419b66f0867bb71b3d885cb10dfed77e6179db08af534f3b99bfc17a5a21"
+      "sha256": "5b3b285badea40a37bfb3057efd3a32b007605014ba2e43e5265ebb071547403"
     },
     {
       "path": "Data/Matlibs/gui_Loc.ttl",
       "size": 175072,
-      "sha256": "873e123edb58ebb4d6c285880be4496f8a8806242867579d3e4611c1adb3383b"
+      "sha256": "fa7c8d335d72c90a35f070b39caf9cf7639e673e61841b0e918f8bef968c478b"
     },
     {
       "path": "Data/Subs/DEU/lib_misc.trb",
@@ -173,7 +173,7 @@
       "sha256": "3a21386a7aa21144547ca49b1dadbbd07c25cfdacc736d6bc65240a9fca9f333"
     }
   ],
-  "tar_sha256": "daba75f6bf77ea66f57c811d16337884e2bf4422285ec477d9aa91d773c760ea",
+  "tar_sha256": "3b2629716ecb3bca1860c33be03185c65d8cfe75092c5f574875c83c4e875dd6",
   "tar_size": 3367788,
   "idx_sha256": "ac587d8df2127d6f95e904d615a21711d5acbce2df3f0a12936629fd7078a65e",
   "idx_size": 244668,
