@@ -1,5 +1,5 @@
 {
-  "version": "data-v1",
+  "version": "data-v2",
   "tar_url": "https://github.com/geansmith1233211-afk/barnyard-ptbr-updates/releases/download/data-v1/Barnyard-Data-v1.tar",
   "tar_size": 1751586940,
   "tar_sha256": "d378fe37364869a0c4e35be3e18a97da58ccb1a8c36207fe36c058df979891aa",
@@ -322,6 +322,170 @@
     {
       "i": 52,
       "offset": 1744830464,
+      "size": 6756476,
+      "sha256": "4f53be2a991c76bad581f6ba736a92b0a160c675efdd21e816ed3c68b582954e"
+    }
+  ],
+  "chunks": [
+    {
+      "i": 0,
+      "path": "gamedata/v1/chunk-00.bin",
+      "size": 67108864,
+      "sha256": "db46ba7ce5ce6495a0d9dce0835e80b760f2a9e83bab6cf4f87403b4aea6eb58"
+    },
+    {
+      "i": 1,
+      "path": "gamedata/v1/chunk-01.bin",
+      "size": 67108864,
+      "sha256": "3e1196aa696d9e5f9f4dd63c61ed96d4c38a610c02a096069ec26e532c7ba78d"
+    },
+    {
+      "i": 2,
+      "path": "gamedata/v1/chunk-02.bin",
+      "size": 67108864,
+      "sha256": "c552b8ef8a65a79f9d6799e002954dde01031a4c900cf31e53eec5498f1bf7c8"
+    },
+    {
+      "i": 3,
+      "path": "gamedata/v1/chunk-03.bin",
+      "size": 67108864,
+      "sha256": "cd3148a82ea18a279af6a4be619b3e98ffd2c501f011525ca4cf58183e37c0e8"
+    },
+    {
+      "i": 4,
+      "path": "gamedata/v1/chunk-04.bin",
+      "size": 67108864,
+      "sha256": "fffae41c7ee14898e6da82e289ac25b5e16f275f7360f79c1e2106955893f46b"
+    },
+    {
+      "i": 5,
+      "path": "gamedata/v1/chunk-05.bin",
+      "size": 67108864,
+      "sha256": "fe4eea07e54ba5ec8f0364e21ced965a1095d26224c323b2ac76467fdad719de"
+    },
+    {
+      "i": 6,
+      "path": "gamedata/v1/chunk-06.bin",
+      "size": 67108864,
+      "sha256": "cb454c96b800214161fa22bc9e988e25c9c974767eada3b69df01f920d112389"
+    },
+    {
+      "i": 7,
+      "path": "gamedata/v1/chunk-07.bin",
+      "size": 67108864,
+      "sha256": "2faf20cdafae3fd48f713054f010f21b747c52abd6408410623a4c78f90e6120"
+    },
+    {
+      "i": 8,
+      "path": "gamedata/v1/chunk-08.bin",
+      "size": 67108864,
+      "sha256": "8dbdd36cf91a3a9e2dcebc46943299d82de01e9fd5ee856857a1d9af15f2fa67"
+    },
+    {
+      "i": 9,
+      "path": "gamedata/v1/chunk-09.bin",
+      "size": 67108864,
+      "sha256": "b16e64f45db54d91ce27c9b32fadf6968b70ee229ffae5eae631da6c8a5731ed"
+    },
+    {
+      "i": 10,
+      "path": "gamedata/v1/chunk-10.bin",
+      "size": 67108864,
+      "sha256": "9ea75373e144b7e169fd60b6fe82c4bf627f8347690b3b4a0a3eab1360901747"
+    },
+    {
+      "i": 11,
+      "path": "gamedata/v1/chunk-11.bin",
+      "size": 67108864,
+      "sha256": "92c491354d2138a42931aee39466d8612b0a7e34584c4b6c8a073228436738ce"
+    },
+    {
+      "i": 12,
+      "path": "gamedata/v1/chunk-12.bin",
+      "size": 67108864,
+      "sha256": "0089f1806d9a7cef014c23199607312e643b61db0844bc2584a3a14bb39905ad"
+    },
+    {
+      "i": 13,
+      "path": "gamedata/v1/chunk-13.bin",
+      "size": 67108864,
+      "sha256": "e896df439d1b6e46335b497da60c6233b196c520248c2d62c0bbfb54c3832ff5"
+    },
+    {
+      "i": 14,
+      "path": "gamedata/v1/chunk-14.bin",
+      "size": 67108864,
+      "sha256": "371c099044d5cc0a7343e716efd8bf9abedfd24acbb8550dc5e622f8ce5315de"
+    },
+    {
+      "i": 15,
+      "path": "gamedata/v1/chunk-15.bin",
+      "size": 67108864,
+      "sha256": "e8d65617033f6ae77b6be92ada2c00042c47ce5e65b1072d67de739f9a0e333a"
+    },
+    {
+      "i": 16,
+      "path": "gamedata/v1/chunk-16.bin",
+      "size": 67108864,
+      "sha256": "a259427bacd600bcd66b0f6a401b80452505dd66bd5dee8b595fcc0884315880"
+    },
+    {
+      "i": 17,
+      "path": "gamedata/v1/chunk-17.bin",
+      "size": 67108864,
+      "sha256": "7a8a69a6516bc71e48642394c678f254727760f051f367dd24a8f3e41f739dfd"
+    },
+    {
+      "i": 18,
+      "path": "gamedata/v1/chunk-18.bin",
+      "size": 67108864,
+      "sha256": "2378e40f70374116899dc467d994e401b80bcafe387ab494e7f4e93e42726355"
+    },
+    {
+      "i": 19,
+      "path": "gamedata/v1/chunk-19.bin",
+      "size": 67108864,
+      "sha256": "fb983348eb6dd59e1a7208504aa41aaaafec86c23c140488eedd63d5d8162fea"
+    },
+    {
+      "i": 20,
+      "path": "gamedata/v1/chunk-20.bin",
+      "size": 67108864,
+      "sha256": "a2d3172fd4a18f3f03181d19616ebdc61a66116fc44e3ff38e2055b9d5cb0cad"
+    },
+    {
+      "i": 21,
+      "path": "gamedata/v1/chunk-21.bin",
+      "size": 67108864,
+      "sha256": "407b8fdbc475fc909ce115973c827b7f4ef9dd61c1e73176f899aa6a42d86518"
+    },
+    {
+      "i": 22,
+      "path": "gamedata/v1/chunk-22.bin",
+      "size": 67108864,
+      "sha256": "d5872f4d9558da18492dc2b89a937284547837cc83f6a5d9f3c53b1aa827e918"
+    },
+    {
+      "i": 23,
+      "path": "gamedata/v1/chunk-23.bin",
+      "size": 67108864,
+      "sha256": "57a92237f3bac1965fe8a2de8f6e0d6e462cd8840e8f2ba95c9712b06c283096"
+    },
+    {
+      "i": 24,
+      "path": "gamedata/v1/chunk-24.bin",
+      "size": 67108864,
+      "sha256": "93916b6fa8a5c23e7c3b4688430128d59779ad0dced486e6c93917cb3c9fcfe7"
+    },
+    {
+      "i": 25,
+      "path": "gamedata/v1/chunk-25.bin",
+      "size": 67108864,
+      "sha256": "f14260f008d42c28327211aa2eb98eadb6e14d0b8e78138acd60b0dad89a4fbd"
+    },
+    {
+      "i": 26,
+      "path": "gamedata/v1/chunk-26.bin",
       "size": 6756476,
       "sha256": "4f53be2a991c76bad581f6ba736a92b0a160c675efdd21e816ed3c68b582954e"
     }
