@@ -1,6 +1,7 @@
 {
-  "version": "v33",
-  "url": "https://github.com/geansmith1233211-afk/barnyard-ptbr-updates/releases/download/v33/Barnyard_PT-BR_v33.apk",
-  "size": 9735123,
-  "sha256": "378a432cb9a9a735b9f35c0486aad9fbbeb0a4d856f657a1ceec70f14163a21c"
+  "version": "v34",
+  "url": "https://github.com/geansmith1233211-afk/barnyard-ptbr-updates/releases/download/v34/Barnyard_PT-BR_v34.apk",
+  "size": 9739219,
+  "sha256": "4a5cbe78dd5f325427b18398e8bfd7efba80cb42e8d6167cb87194939836481e",
+  "novidades": "Botões do menu sem buraco; resumo de novidades no atualizador."
 }
