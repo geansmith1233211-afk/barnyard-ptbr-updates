@@ -1,5 +1,5 @@
 {
-  "version": "15.27",
+  "version": "15.28",
   "base_apk": "Barnyard_PT-BR_v29.apk",
   "files": [
     {
@@ -50,7 +50,7 @@
     {
       "path": "Data/Matlibs/PMAmerican.ttl",
       "size": 20976,
-      "sha256": "c74f8300c7e796c61b80280c9e6fb15362d99e9e8e207973889e3d015bdb5027"
+      "sha256": "dcba9598343e2fc6addef7e37bac47f22da6f1ddd897450f29817f8d94a40073"
     },
     {
       "path": "Data/Matlibs/gui_Loc.ttl",
@@ -60,7 +60,7 @@
     {
       "path": "Data/Models/americanM_anims.trb",
       "size": 488636,
-      "sha256": "4e0b2015640d30e6cb32bac23dbac62e41ec1af46f8e4af1bd13f11bf4281873"
+      "sha256": "42f5c05987adf7f2e2f41c1563f923aba235280bcb3e42a63bc4b1c7519a04e5"
     },
     {
       "path": "Data/Subs/DEU/lib_misc.trb",
@@ -183,7 +183,7 @@
       "sha256": "3a21386a7aa21144547ca49b1dadbbd07c25cfdacc736d6bc65240a9fca9f333"
     }
   ],
-  "tar_sha256": "b8e8ade1d30590f18968f7a3b34951bb47e85f49b92cc489a0e8f118aea7bfaf",
+  "tar_sha256": "3bd1f23caf1403038d07d561fe4741c512ae37a2a07bec1d2754fa69df058980",
   "tar_size": 3877016,
   "idx_sha256": "68f8f99da69e1f6a7f0a47204311e3a731fe163d449ddfa03d00aa49d9044c5d",
   "idx_size": 244678,
