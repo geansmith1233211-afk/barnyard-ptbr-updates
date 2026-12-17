@@ -1,11 +1,11 @@
 {
-  "version": "15.32",
+  "version": "15.33",
   "base_apk": "Barnyard_PT-BR_v29.apk",
   "files": [
     {
       "path": "Data/GUI/texsec.trb",
       "size": 110508,
-      "sha256": "02e314d14999afd973b05c9defdfeba5fd4698038d83f93fc37ff1a09e164251"
+      "sha256": "5e835893d5f578a53bc3c88197b8195fddc47f4549326b92551f77d0d579481c"
     },
     {
       "path": "Data/Locale/eng-uk.trb",
@@ -245,7 +245,7 @@
     {
       "path": "Data/Matlibs/gui_Loc.ttl",
       "size": 175072,
-      "sha256": "22b0d4aabf157cd2e45dc4263a9e20f85443d164da6b33fd303ef3acc686fcab"
+      "sha256": "ce457c079073f31044c3a6933f5cfaea1431afecb969d342334f6c6824dc61dc"
     },
     {
       "path": "Data/Subs/DEU/lib_misc.trb",
@@ -368,7 +368,7 @@
       "sha256": "3a21386a7aa21144547ca49b1dadbbd07c25cfdacc736d6bc65240a9fca9f333"
     }
   ],
-  "tar_sha256": "f3cd4f4a45f7fad5542f0e8a8179977894729cc1cfd09401102a9c81a59a0429",
+  "tar_sha256": "f8da8c066af24386a8c668ad2780b3e1f88fb87d40cefd61ee38d026b4a99074",
   "tar_size": 41756136,
   "idx_sha256": "8f7af7efdf25ae2983a6db5347e653cea5d8cfee92df1de81ffb6220544bcdf9",
   "idx_size": 244919,
