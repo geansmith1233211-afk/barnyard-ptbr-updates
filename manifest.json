@@ -1,5 +1,5 @@
 {
-  "version": "15.29",
+  "version": "15.30",
   "base_apk": "Barnyard_PT-BR_v29.apk",
   "files": [
     {
@@ -46,6 +46,201 @@
       "path": "Data/Locale/spa.trb",
       "size": 267784,
       "sha256": "2b4f3f05afdfb84a925e41fba39eb1a6f7d21dbf0710551f9d10bd10952f00b4"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Barn_Pool.ttl",
+      "size": 984308,
+      "sha256": "14182691aa6cc9913d322592b96b5fe3b95c0a94af28bbe86ac64643dd79bd0a"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Barntender.ttl",
+      "size": 984332,
+      "sha256": "25497dfb40b40ee0695533a0c38d74a16c23613dd99ecc75c612787977e09a9a"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Beady.ttl",
+      "size": 984280,
+      "sha256": "673e0bcab8f04ac6badbfa0332908334889121034f78548321f825bbd5cedcb2"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Bike_Race.ttl",
+      "size": 984308,
+      "sha256": "d11f56ffd8c437e58bad8cc2050538256ad0e5a175a7d1df983c179ce24aac25"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Border_Patrol.ttl",
+      "size": 984336,
+      "sha256": "3531b8c90a47b02855b6e5742c6fbd38615adf37d84931192edda35a478d5a49"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Chasing_Chicks.ttl",
+      "size": 984360,
+      "sha256": "da169623ad24c67b8ad2eb39426a181c97129ef24c43ded7be4402d66c6c2ac3"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Chicken_Coop_Defender.ttl",
+      "size": 984392,
+      "sha256": "13c2dbe16acb156630326d4d25ca47706d27670fa4a03daa37a8aa0e857a032d"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Chicken_Launch.ttl",
+      "size": 984360,
+      "sha256": "1cd65081277edc369671f08f825ee55bce2428941b4eeac999e1d0a0010f0453"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Cow_Tipping.ttl",
+      "size": 984332,
+      "sha256": "a8705aa2220b756a3fcf36a8b9e86ece7e4172a0e2995bf81fae7239a93babed"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Darts.ttl",
+      "size": 984280,
+      "sha256": "e2ee1d0a0dadf9fc67678bad27e579fb5db8dcca9848c364ba8e2862e6a6c752"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Gopher_Golf.ttl",
+      "size": 984332,
+      "sha256": "5f660bf01e654ef816a2aadde941a6ab2b619a306c855d9d5b36708d24baed20"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Honey.ttl",
+      "size": 984280,
+      "sha256": "561a96406418fd9c58c10439e33a0e5075a3d217f37588777acb5d3a28d32d3f"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Joy_Ride.ttl",
+      "size": 984308,
+      "sha256": "c5a6a4e6040b046686537911efe70a363b04ba4724ae6f7c9a18f6cee5fe8f8c"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Mailman.ttl",
+      "size": 984304,
+      "sha256": "886f906b6426344f892992f133cd5122fd550943dc8c26b1883521b6d58ae925"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Milk_Match.ttl",
+      "size": 984332,
+      "sha256": "ba7418798f6db6c1466b62dd03cb923887d59bfd37f87be210f0c7a1140a506f"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Mud_Jump.ttl",
+      "size": 984308,
+      "sha256": "c4b00f7553b3d93febc39d7e4612fb2057fb2f1e8c05be0f67a1273c556179ac"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_Barn_Champ.ttl",
+      "size": 984360,
+      "sha256": "57d3e574e7f38d3eeda7e945c1f6092916717399061d06011818afec0f34542a"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_Goldrush.ttl",
+      "size": 984336,
+      "sha256": "b7f6aaada24640477bb6016fbd0afe77a21ad97b76e014ec9a29c99c8a8e45c4"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_Gopher.ttl",
+      "size": 984332,
+      "sha256": "b457bcdaf3e9f2a9bea0dd50a24a863ecd1d0ba770d5a4b10dce5adc775ce877"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_How_to_Move.ttl",
+      "size": 984360,
+      "sha256": "a4953206e80306ba9ba4bacebf89730fd9ef94ac59fab6ad0f4931b5be4a1571"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_Milkweed.ttl",
+      "size": 984336,
+      "sha256": "ab13a3657bcf526b1a5434b1291eb27db859cbb6240ab44c7baa0edd0ef1f990"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_bike.ttl",
+      "size": 984308,
+      "sha256": "63a2faba0f36d54ecabd532b3aea79602e8ba2aff7bfa9a1048423d5b995005d"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_inventory.ttl",
+      "size": 984336,
+      "sha256": "662458e3465c71fed665209e9dae6e57018bca5a5bc0b50e9aadf0d52566f584"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_metal.ttl",
+      "size": 984308,
+      "sha256": "f303f1026d2c1983a9cb9f9cff52836ae2b322145df276b3e1de7317158c72fb"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_missions.ttl",
+      "size": 984336,
+      "sha256": "17fa22cf333d1bf833e87287d85c734210223f8f252adec10e152018de9721bd"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_party.ttl",
+      "size": 984308,
+      "sha256": "d9cac71a155f4ddfc883297e366ff6afe4c4fc6ec581f1f91e4366a63e66702d"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_recipe.ttl",
+      "size": 984332,
+      "sha256": "4eade774e1db7bc96e815f08b59f800df83c98c5969191624ad4fb836119fba4"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_sunglasses.ttl",
+      "size": 984360,
+      "sha256": "1fec8d04f251476e3105390ed4dda0cd0e15b19ed02505f0bf667b739d4a412c"
+    },
+    {
+      "path": "Data/Matlibs/bkg_SIM_text_messages.ttl",
+      "size": 984364,
+      "sha256": "17e10b63ed65efbf2db033de0c2fc7b3cd06ab8da74e2a474b6d52d188a530de"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Scarecrow.ttl",
+      "size": 984308,
+      "sha256": "01c28c85073ce90a28714680b7fa1b1e66d70c6a0b38cdb0105ce133fd0ca9c0"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Sharp_Squirter.ttl",
+      "size": 984360,
+      "sha256": "aad684c28d63665c2a4852d47c38b677118600ebda8ddac4f3e53d05149dcf1f"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Showdown.ttl",
+      "size": 984308,
+      "sha256": "d931d60f6670a040f8bccca6f265e22fdf31066327d8272247315ef13817a44a"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Veggie.ttl",
+      "size": 984304,
+      "sha256": "3afb11e33bd0a8a84486f281c9bdc0aea4a88ffb5e7cedf35df1778da90b0d60"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Whack_a_Rack.ttl",
+      "size": 984336,
+      "sha256": "c2ace22cc080e52ce3234868de26231fe07a6f34388f8a7750ea3799838de18e"
+    },
+    {
+      "path": "Data/Matlibs/bkg_Wild_Mike.ttl",
+      "size": 984308,
+      "sha256": "93b4c61280f7bafbc98b78081d74a6f824886d4ed0ae439d990c1bfe5370d29b"
+    },
+    {
+      "path": "Data/Matlibs/bkg_chickenflight.ttl",
+      "size": 984336,
+      "sha256": "a3c515c3b76a662df4ccd48cb0e68c7b695138c79a1af92d5d65178c7fb7b138"
+    },
+    {
+      "path": "Data/Matlibs/bkg_statues.ttl",
+      "size": 984304,
+      "sha256": "e00c64802736764cad81667bbc25b6c4379b84a7f437a1f5325cde6dedb74477"
+    },
+    {
+      "path": "Data/Matlibs/bkg_todo_border.ttl",
+      "size": 984332,
+      "sha256": "1f647577d707926fda7213cbef647bdfadd6ced9e94ea4bd6d11d25390e06aa5"
+    },
+    {
+      "path": "Data/Matlibs/bkg_todo_list.ttl",
+      "size": 984308,
+      "sha256": "4de167dc2b8b90c4869021ce45422c21af411c952b1acfc134543beae0aa22af"
     },
     {
       "path": "Data/Matlibs/gui_Loc.ttl",
@@ -173,9 +368,9 @@
       "sha256": "3a21386a7aa21144547ca49b1dadbbd07c25cfdacc736d6bc65240a9fca9f333"
     }
   ],
-  "tar_sha256": "a2987d41c4f261f1b761463f9a79b34ae802ef7c3c29c68f56faf9199edc4674",
-  "tar_size": 3367404,
-  "idx_sha256": "1d92b6b4fac7a53ce176be226b07a3b611a3a86faa542448ad6712f9a953d452",
-  "idx_size": 244668,
+  "tar_sha256": "4f2e3f9d7bcf8948c68da4aa08c25db2f97180c82c70937c6d523969b2b80579",
+  "tar_size": 41756136,
+  "idx_sha256": "8f7af7efdf25ae2983a6db5347e653cea5d8cfee92df1de81ffb6220544bcdf9",
+  "idx_size": 244919,
   "index_lines": 5513
 }
